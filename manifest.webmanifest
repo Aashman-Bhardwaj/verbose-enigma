@@ -1,0 +1,19 @@
+{
+  "name": "Verdant Lab – Smart Solar Tree",
+  "short_name": "Verdant Lab",
+  "description": "Explore the Smart Solar Tree science project, its technology, working model and impact.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f2e9",
+  "theme_color": "#173d32",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
